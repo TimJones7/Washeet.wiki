@@ -1,0 +1,1 @@
+This will explain the process we use for handling ticket creating, grooming, sprint planning and management
